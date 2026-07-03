@@ -1,0 +1,29 @@
+{
+  "name": "bytebard",
+  "version": "1.0.0",
+  "description": "A modern CLI tool that transforms source code into an interactive, embeddable documentation site",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "npm run clean --workspaces",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "documentation",
+    "cli",
+    "webassembly",
+    "interactive",
+    "code-snippets",
+    "embeddable"
+  ],
+  "author": "ByteBard Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
